@@ -1,0 +1,220 @@
+[
+  {
+    "timestamp": "2025-11-28T17:13:38+05:00",
+    "email_subject": "Want to Sell: CANON I-SENSYS X C1333i",
+    "email_sender": {
+      "name": "k226006 Muhammad Muneeb",
+      "email": "k226006@nu.edu.pk"
+    },
+    "classification": {
+      "type": "SELL",
+      "confidence": 0.9
+    },
+    "spam_info": {
+      "is_spam": false,
+      "spam_score": 0.2,
+      "reasons": [
+        "Excessive caps in subject"
+      ]
+    },
+    "metadata": {
+      "urgency_score": 0.0,
+      "headers": {
+        "Delivered-To": "360testing01@gmail.com",
+        "Received": "from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])        by mx.google.com with SMTPS id a640c23a62f3a-b76f51f7439sor108703666b.11.2025.11.28.04.13.51        for <360testing01@gmail.com>        (Google Transport Security);        Fri, 28 Nov 2025 04:13:51 -0800 (PST)",
+        "X-Received": "by 2002:a17:907:1b28:b0:b73:6f8c:612b with SMTP id a640c23a62f3a-b76715653d5mr2958354166b.16.1764332031127; Fri, 28 Nov 2025 04:13:51 -0800 (PST)",
+        "ARC-Seal": "i=1; a=rsa-sha256; t=1764332031; cv=none;        d=google.com; s=arc-20240605;        b=WlPxg52KVf3VDKm3KLFlcO91tRfFlToxNDvzFp2KGHTCAm/yUzSocV2tmbo8EqjiaX         D0Wd6LTXEYUdnx/zbdjfYPrizQWKHyHtfb2jKoPzYOs+xxfsYc8AKKlkM1uHjXJItCzH         Z4+ivc6y38cCEMt+1DrVPP5vZwRu6RPrTJiRyoyNC7JFJjd1RyomorWHMV3eTrk6nUep         4/rx0EcoL/RMgFWe/38tox8CrtzuVlWocx5LorbRlnSa5cSbJI9i/lSovcJ+FW3jYe5L         sVh+/NrN2/l+ErYV9CnCaxgZUXFkyQyI8bFQ/3Nfn9EsaojW3UzI0LcadG7LaAhmeLx1         iVLA==",
+        "ARC-Message-Signature": "i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;        h=to:subject:message-id:date:from:mime-version:dkim-signature;        bh=OIQfKF0I1AeEQuyYqw7NFSYAsjnpi5ch9B7sm49h3KA=;        fh=fm1Nf+juaLbd+yfXcVcb6mYGR1/51bOodD9KW714yJc=;        b=Si01MFbaPcCQ+Q30P0jIm987jOXaSQ5H/vsmJuaJKViUqmeXc+QoaB0x1OYnmrAtSI         Crh7jRY76CAOzRtVkgZnfytgJRPO9WFvUcM1wy83kBYvsvDOYwYNnFLVAl5EokoRXs5K         3QMX4NiogWdKrOfWwCu82z27iA5yVcHzlE45Mtlrqq24nPVtftYk4+FTDC45lzvdwkCV         MF566LzR2jMc957XcGZm7EYC7YUlMTGu4qJq84A9F2Vnl9mSV4O6BDTWhPUi8pwgu6PJ         vDRlFQd3FH91RlMbMbhUqiznjse7KfZlWNNWTPd0d1QXik3gzTwaGOGsrQ7txqrqmZ18         yiVA==;        dara=google.com",
+        "ARC-Authentication-Results": "i=1; mx.google.com;       dkim=pass header.i=@nu.edu.pk header.s=google header.b=uAb3JG12;       spf=pass (google.com: domain of k226006@nu.edu.pk designates 209.85.220.41 as permitted sender) smtp.mailfrom=k226006@nu.edu.pk;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=nu.edu.pk;       dara=pass header.i=@gmail.com",
+        "Return-Path": "<k226006@nu.edu.pk>",
+        "Received-SPF": "pass (google.com: domain of k226006@nu.edu.pk designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;",
+        "Authentication-Results": "mx.google.com;       dkim=pass header.i=@nu.edu.pk header.s=google header.b=uAb3JG12;       spf=pass (google.com: domain of k226006@nu.edu.pk designates 209.85.220.41 as permitted sender) smtp.mailfrom=k226006@nu.edu.pk;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=nu.edu.pk;       dara=pass header.i=@gmail.com",
+        "DKIM-Signature": "v=1; a=rsa-sha256; c=relaxed/relaxed;        d=nu.edu.pk; s=google; t=1764332031; x=1764936831; dara=google.com;        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject         :date:message-id:reply-to;        bh=OIQfKF0I1AeEQuyYqw7NFSYAsjnpi5ch9B7sm49h3KA=;        b=uAb3JG12Vtx5Fr0zySnJ/vdpGgXJ0tFO94c7FuB9FNdeBXtseggIGnCLhJwXdj/hik         zpdht/SpSH/uvJ6eQYRjOQNxjtIINv1gjJdbG2BwxWWFLqfmaQn3C4gDUj8//PcM/xa+         MpAcVkUUcaw2a1PHy63BX25wkjlpXHK2LL6kmE8KL8UmxE4xL7R6A+27PmFNpW/DPFjK         g2UdLeQyuBXdDhYaK837w6diICNoRInziRpdCVwns0TV+tAPtRcXD7E9QcIhqN4Ls1MY         FSsOgnrQHmExfb9nFIEo3ipI9kW1WYgqIEanexsLBrc3uXAG+CVVkntfhmfFt+2s61Ly         qoZw==",
+        "X-Google-DKIM-Signature": "v=1; a=rsa-sha256; c=relaxed/relaxed;        d=1e100.net; s=20230601; t=1764332031; x=1764936831;        h=to:subject:message-id:date:from:mime-version:x-gm-gg         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;        bh=OIQfKF0I1AeEQuyYqw7NFSYAsjnpi5ch9B7sm49h3KA=;        b=Qqtgw2gI5sFfR3Syb1ELWl6DXbPeQHWDbJ+8W002i7dBoXXPAdaTfzDUlZkSI/zUq/         qyuN9kUwX02SzXRh54jiKrnMww54WakkK7RbCjHyF724ddRFo+YhvgRfHFzbpm3TSB+I         X6n87JN7O/jGVNKvTq7KqPZ2LOVOGvsQy7LNaN6foLR0ovVVfGZts33vQAo98bdxZ3b8         GZA72kHQ5x33tC6jEvi12IoSvO29poQDY/uM+FeNBWp4ZpB4IdcI2RCs8IOcxDDJXp6X         3OihBAFuKnF3nqKkyX91ZONcZM+9wDQW5ih6/xuoWC12HoaxuUSXRlTDMJFJ34nPiucR         AKCg==",
+        "X-Gm-Message-State": "AOJu0Yw1g5Bhyj7bBYPECcA0tYLEhty4a4HltL/NWIiuQ9gVa0xDGzpT hBbkLAkDLvwkffKohhw7V8h0WfCDdr5q2quSvD/h5grwiqzEM6fiW1gszEHkHJ5Nfux9sYVglf2 Gy0XQa9Tp1gYuS6V0xpnGESnGlpkjEIPCKm/QegIgEaIxNPFl9ekYeA==",
+        "X-Gm-Gg": "ASbGncsC2FRMj1POTqEyuzC6Hm3i8YcZ6bqEKiJNQvvPKs8PI17bYhCZ8iQ6gqZcK6I JOEjjrQkrdqF2hVGwYV76SHuBiHh7bQHJl7ilxL3BDI0eTAe1DtcGFyEv4VJ0jqs0Mnnaae0Tx+ mQ+QHRW4q8SQK+/L9TpNvVG7gE5kD0sgOPnz7tUUZz14VZt1lsYU9emkTIQvFNK+1WQv/xjMz6k QMrbzuEHzk2BLhe5PNdYTCkhK88ZF9HRs+MuscrLSklMkIkNya1GGp0whxggYQIzFcwRsJo",
+        "X-Google-Smtp-Source": "AGHT+IGN+solMrzG0HL1NnVt5s649Bb2ePH41Hs8m7DfSi2uwU5LfdZlu4rv/Lg1MfWvhoBpwhGJSfV04vsWzPP4LpM=",
+        "MIME-Version": "1.0",
+        "From": "k226006 Muhammad Muneeb <k226006@nu.edu.pk>",
+        "Date": "Fri, 28 Nov 2025 17:13:38 +0500",
+        "X-Gm-Features": "AWmQ_bmY949ys2vSyDs3stoV73EEBNqYRUnGiuv1W5rO2l3UHJ0muTkOnvHgRSU",
+        "Message-ID": "<CAEx7Q3pmiyxkLtq4qg2UwEVnMSuwAzuV4QqndXHt8je+XiNfCQ@mail.gmail.com>",
+        "Subject": "Want to Sell: CANON I-SENSYS X C1333i",
+        "To": "360testing01@gmail.com",
+        "Content-Type": "multipart/alternative; boundary=\"000000000000fb3dc20644a68f5f\""
+      }
+    },
+    "extracted_products": [
+      {
+        "specifications": {
+          "product_type": "",
+          "brand": "CANON",
+          "model": "have",
+          "attributes": {
+            "specifications": {
+              "Quantity available": "33 Pcs"
+            },
+            "features": [],
+            "technical_details": {
+              "Product Code (SKU/MPN)": "5455C002"
+            }
+          }
+        },
+        "quantity_info": {
+          "quantities": [
+            33
+          ],
+          "primary_quantity": 33
+        },
+        "multi_model_quantity": [],
+        "company_info": {
+          "name": "GHZ SERVICE SRL",
+          "type": "seller",
+          "location": {
+            "raw": "Italy",
+            "country": "Italy",
+            "country_code": null,
+            "region": ""
+          },
+          "emails": [],
+          "phones": []
+        },
+        "price_info": [],
+        "location_info": [
+          {
+            "raw": "Italy",
+            "country": "Italy",
+            "country_code": null,
+            "region": null,
+            "standardized": false
+          }
+        ],
+        "normalized_specifications": {
+          "ram": "",
+          "storage": "",
+          "screen_size": "",
+          "processor": ""
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-11-28T16:25:36+05:00",
+    "email_subject": "WTB: JBL Headphones TUNE 500 - 3000pcs",
+    "email_sender": {
+      "name": "k226006 Muhammad Muneeb",
+      "email": "k226006@nu.edu.pk"
+    },
+    "classification": {
+      "type": "BUY",
+      "confidence": 0.9
+    },
+    "spam_info": {
+      "is_spam": false,
+      "spam_score": 0.0,
+      "reasons": []
+    },
+    "metadata": {
+      "urgency_score": 0.0,
+      "headers": {
+        "Delivered-To": "360testing01@gmail.com",
+        "Received": "from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])        by mx.google.com with SMTPS id a640c23a62f3a-b76f516a649sor142297966b.2.2025.11.28.03.25.49        for <360testing01@gmail.com>        (Google Transport Security);        Fri, 28 Nov 2025 03:25:49 -0800 (PST)",
+        "X-Received": "by 2002:a17:907:3d4f:b0:b77:1427:bb5e with SMTP id a640c23a62f3a-b771427bbc2mr84565766b.1.1764329148177; Fri, 28 Nov 2025 03:25:48 -0800 (PST)",
+        "ARC-Seal": "i=1; a=rsa-sha256; t=1764329149; cv=none;        d=google.com; s=arc-20240605;        b=DF05knv+R/6YLAmWnd2fnTtG1EmRSpoot8g48pvA+MwwHhqt5G3P35qFytajRnUKSS         qiH7wuqVyxKOr2aAXFBtaegXaniEYxIT1x9T+57hwDJ1aZBq/Ax4ZXlf2Unk8NNq+mHC         +98J7cUt93GSuFlpfX50Rwq/w2r9Di+4GWTC1N5XL1T6H32fTytb5XJaMP6Gl5f9mVOb         oHN4n/4RBvU42GEb7M2v9B0nluO1I8YDbHbRYSQxj/vmG+igz1lH6auVerinNGNvzO3R         ph7SboT7eGu43lA+ODG5fVMH89sRzcEiYKhJo/fviXhUtMPVykT3cRl8KWQ+Y3X5X5Rq         2seg==",
+        "ARC-Message-Signature": "i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;        h=to:subject:message-id:date:from:mime-version:dkim-signature;        bh=LLUxk+2aGFlH08SlXWDVhwY4SsC9t/lC0u0vndPpeK8=;        fh=fm1Nf+juaLbd+yfXcVcb6mYGR1/51bOodD9KW714yJc=;        b=gRy2qlwktvsrhjaCuUiTCrhyaddekww47umuOuPSRZeBYfNgSvpcVHT+GxSinHgWrv         SzfPDqhQCnvVq+XVN6jJyoq4AD1SpaOPWnLVGT1+yjxAnUdvakJTPn4tkLxEhyBWbwlW         EbBECu1CILzi2/eTUg4JGqM7L8O5GLq9HVXhy7Sz2YEGPSQYDeQiRzRreEgpXC8SLqhb         HWkhnvRxLQ9b78P3NopG4aiAJ5A2b+8mbheb104ZijBmeQmBoGZn36vP+PX82vfw2GCe         W+8bIesoKz1eif3eBuCsr7/DhzQ2rWqG1uDhvmQVSWeeK7mZjGqmJOD+duXbSCec8DLZ         bBKA==;        dara=google.com",
+        "ARC-Authentication-Results": "i=1; mx.google.com;       dkim=pass header.i=@nu.edu.pk header.s=google header.b=\"iyDyFN/8\";       spf=pass (google.com: domain of k226006@nu.edu.pk designates 209.85.220.41 as permitted sender) smtp.mailfrom=k226006@nu.edu.pk;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=nu.edu.pk;       dara=pass header.i=@gmail.com",
+        "Return-Path": "<k226006@nu.edu.pk>",
+        "Received-SPF": "pass (google.com: domain of k226006@nu.edu.pk designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;",
+        "Authentication-Results": "mx.google.com;       dkim=pass header.i=@nu.edu.pk header.s=google header.b=\"iyDyFN/8\";       spf=pass (google.com: domain of k226006@nu.edu.pk designates 209.85.220.41 as permitted sender) smtp.mailfrom=k226006@nu.edu.pk;       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=nu.edu.pk;       dara=pass header.i=@gmail.com",
+        "DKIM-Signature": "v=1; a=rsa-sha256; c=relaxed/relaxed;        d=nu.edu.pk; s=google; t=1764329149; x=1764933949; dara=google.com;        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject         :date:message-id:reply-to;        bh=LLUxk+2aGFlH08SlXWDVhwY4SsC9t/lC0u0vndPpeK8=;        b=iyDyFN/8o9TEV/ZF+y6a7qe+LeKniJUSzg63OFAGZvj0NJpGRLVGud8bXyXZe2u+Xb         rHMy8k6M5ZcYcum1m16doKcxzzUq9R8Jx1jlCHatvz14sb8w6b4ip7Ie9Qv8+9Gg1wBl         NhF+abd3EXlYPgXTMqMlaL/I1oMibKMjQSXm17RkzRp/W4PcaDJ3Wyv8r2isSzzTb20O         Z5lcgET6YIu6i3wgRdXVLTkF+z35Vc2ylj99h2wNANv/YUXCW06ThFMCzAJ12DnOc79E         4PYpykDvs2419vzDfBjfzSH/c/2xC6adhM9dOahVHkgLj7g6JqkkCp28jOb4c0qrmInb         6/sQ==",
+        "X-Google-DKIM-Signature": "v=1; a=rsa-sha256; c=relaxed/relaxed;        d=1e100.net; s=20230601; t=1764329149; x=1764933949;        h=to:subject:message-id:date:from:mime-version:x-gm-gg         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;        bh=LLUxk+2aGFlH08SlXWDVhwY4SsC9t/lC0u0vndPpeK8=;        b=QuBGEvEzW0eFOKbcGnJM0RNfTYxAgdMEuOGU83yJOObNTHCYz4RGnl05K22ro1maWX         J1YwFjU+fUzwepxEVKqltLliOXqeSOwZRn4IFLEw5rpARo04Y3csb7VIx7sobTPtF8bz         eVwH/1KawGI8d9EFqTPXHOz6AA0VHn4IkzTd60iDWQft14huJVm6AYcqbHSNRHafeI2+         WP02+U2j3Qy0WE4jYD4TZ76/lY1N6/D9SoqzIrv+moGatlWp+yGUNtIRcJ0/lNQRNwtQ         kah3wLRjCl3Wlspuj3zhwd+ANFfaJN5YfM0L3lBvct2U7t172OXpXzAmHJ90pgrouhnQ         1SnQ==",
+        "X-Gm-Message-State": "AOJu0Yz21HyKpEIed61X6neO30uiOjuhMVUeijNMPL+PvPhLqridFWQL rbfu2UlHmu9UlYxbKqRt/bkocXg0HwhOQU/SJA7yGe4gvdjfLtO7eH4ZvQ/N/PShYS38VyRczo6 wj9wWBP1EGTg5BmJXxZZV5r2e6L3+oPt5adobvIH8d8EM0toMW79MIQ==",
+        "X-Gm-Gg": "ASbGnctCIWUyEZgdl9wk4QQfN9XPNAHdKf8DuyAZTmH7e9Vx5HdANOLmBauM4Upun8C qCdChrH+bWmQMsC60vLObUOMWMahHv8REz1PSGO2XDUHvnHSpqIOSDjco+5kxviS/U/EmCHE3fv r4jgfkEpYS1H359AnpVIjerRETFtSbUlWDO13kjv7SjioM7uw/mjfu1QhGC32JVWLOJvgkC9f9L x8EkzyVY8NhQ/JlT9+6S+w6a0PAnMrNavyteH0G2XWf/sv2Dtx8gDjgypdsxzN4NVrIU+psELBY v4pqHeg=",
+        "X-Google-Smtp-Source": "AGHT+IGlwwnUwgfapvO7uaVqttkMilJe+0K5pkaB3Dpu8/eBAy3S9SfnmB2eKS4paIHMQFELbRsljC3N4PK2pLPhhow=",
+        "MIME-Version": "1.0",
+        "From": "k226006 Muhammad Muneeb <k226006@nu.edu.pk>",
+        "Date": "Fri, 28 Nov 2025 16:25:36 +0500",
+        "X-Gm-Features": "AWmQ_bnv9m5biiv0bM-l5ozQMZdRhtPdECCalZoaSik416aHqaAH9zSIczI1aTo",
+        "Message-ID": "<CAEx7Q3pDR_mokEG__r1pu9kXGCV_iapWaa-cNP3Pa646d4Om=g@mail.gmail.com>",
+        "Subject": "WTB: JBL Headphones TUNE 500 - 3000pcs",
+        "To": "360testing01@gmail.com",
+        "Content-Type": "multipart/alternative; boundary=\"00000000000024f1360644a5e417\""
+      }
+    },
+    "extracted_products": [
+      {
+        "specifications": {
+          "product_type": "",
+          "brand": "JBL",
+          "model": "TUNE 500",
+          "attributes": {
+            "specifications": {
+              "Product Type": "Headphones",
+              "Target Colors": "Black, White",
+              "Target Purchase Quantity": "3000 pcs"
+            },
+            "features": [],
+            "technical_details": {
+              "Black Variant Identifier": {
+                "SKU": "JBLT500BLK",
+                "EAN": "6925281939921"
+              },
+              "White Variant Identifier": {
+                "SKU": "JBLT500WHT",
+                "EAN": "6925281939938"
+              }
+            }
+          }
+        },
+        "quantity_info": {
+          "quantities": [
+            500,
+            3000,
+            6925281939921,
+            6925281939938
+          ],
+          "primary_quantity": 3000
+        },
+        "multi_model_quantity": [
+          {
+            "model": "6925281939938",
+            "quantity": 3000
+          }
+        ],
+        "company_info": {
+          "name": "ALMACOM DISTRIBUTION GMBH",
+          "type": "buyer",
+          "location": {
+            "raw": "Germany",
+            "country": "Germany",
+            "country_code": null,
+            "region": ""
+          },
+          "emails": [],
+          "phones": [
+            "6925281939921",
+            "6925281939938",
+            "6925281939921",
+            "6925281939938"
+          ]
+        },
+        "price_info": [],
+        "location_info": [
+          {
+            "raw": "Germany",
+            "country": "Germany",
+            "country_code": "DE",
+            "region": "Europe",
+            "standardized": true
+          }
+        ],
+        "normalized_specifications": {
+          "ram": "",
+          "storage": "",
+          "screen_size": "",
+          "processor": ""
+        }
+      }
+    ]
+  }
+]
